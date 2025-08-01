@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "539793519107",
+    "project_id": "the-dairy-fd0c9",
+    "storage_bucket": "the-dairy-fd0c9.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:539793519107:android:22082512ee82165f845436",
+        "android_client_info": {
+          "package_name": "com.example.thedairy"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCGYxwsVnLLeV4VgJr37nqH_wGlnPtFVfQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
